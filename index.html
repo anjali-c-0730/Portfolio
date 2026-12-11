@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anjali Chittivelu | Portfolio</title>
+  <meta name="description" content="Personal portfolio of a Statistics and Data Science student at UCLA.">
+  <style>
+    :root { --ink:#173a3e; --accent:#245b58; --muted:#4b6266; --bg:#f8faf9; --line:#dce6e3; --soft:#e2ebe7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    a:focus-visible { outline:3px solid #447d79; outline-offset:4px; }
+    .wrap { max-width:1040px; margin:auto; padding:0 28px; }
+    header { border-bottom:1px solid var(--line); }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap; padding:22px 0; }
+    .brand { font-weight:800; text-decoration:none; letter-spacing:-.03em; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:18px; }
+    .nav-links a { font-size:.9rem; text-decoration:none; }
+    .nav-links a:hover { text-decoration:underline; }
+    .hero { display:grid; grid-template-columns:1fr 240px; align-items:center; gap:56px; padding:68px 0 58px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.15em; font-size:.75rem; font-weight:750; color:var(--accent); margin:0 0 10px; }
+    h1,h2,h3 { line-height:1.2; letter-spacing:-.03em; margin:0 0 12px; }
+    h1 { font-size:clamp(2.6rem,6vw,4.6rem); }
+    h2 { font-size:1.9rem; }
+    h3 { font-size:1.15rem; }
+    .subtitle { font-size:1.15rem; font-weight:600; color:var(--accent); margin:0 0 16px; }
+    p { color:var(--muted); margin:0 0 14px; }
+    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .button { display:inline-block; padding:10px 20px; border-radius:8px; text-decoration:none; font-weight:600; border:1px solid var(--accent); }
+    .primary { background:var(--accent); color:white; }
+    .secondary { color:var(--accent); }
+    .button:hover { filter:brightness(.91); }
+    .photo { width:100%; aspect-ratio:4/5; background:var(--soft); border-radius:18px; position:relative; overflow:hidden; display:grid; place-items:center; }
+    .photo img { width:100%; height:100%; object-fit:cover; position:absolute; inset:0; }
+    .photo-placeholder { color:var(--accent); text-align:center; font-size:.88rem; padding:12px; }
+    .photo-placeholder svg { display:block; margin:0 auto 8px; }
+    section { padding:36px 0; border-top:1px solid var(--line); scroll-margin-top:20px; }
+    .education { margin-top:22px; padding:18px 22px; background:var(--soft); border-radius:10px; }
+    .education p { margin:0; }
+    .cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:22px; }
+    article { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; }
+    article p:last-child { margin-bottom:0; }
+    .tag { text-transform:uppercase; font-size:.7rem; letter-spacing:.08em; font-weight:750; color:var(--accent); margin-bottom:10px; }
+    .skills { display:flex; flex-wrap:wrap; gap:9px; padding:0; list-style:none; }
+    .skills li { background:var(--soft); border-radius:7px; padding:5px 12px; color:var(--accent); font-size:.88rem; }
+    .contact { text-align:center; }
+    .contact .buttons { justify-content:center; }
+    footer { text-align:center; color:var(--muted); font-size:.8rem; padding:24px 0; border-top:1px solid var(--line); }
+    @media(max-width:650px) { .wrap{padding:0 20px;} .hero{grid-template-columns:1fr;gap:28px;padding:40px 0;} .photo{width:180px;grid-row:1;} .cards{grid-template-columns:1fr;} .nav-links{gap:12px;} }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">Anjali Chittivelu.</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Anjali Chittivelu</h1>
+        <p class="subtitle">Statistics &amp; Data Science | UCLA</p>
+        <p>I am interested in the intersection of data science, healthcare, research, and community engagement. I enjoy applying analytical thinking to real-world problems and working with people from diverse backgrounds.</p>
+        <div class="buttons">
+          <a class="button primary" href="Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="photo">
+        <div class="photo-placeholder" aria-hidden="true">
+          <svg width="58" height="58" viewBox="0 0 58 58" fill="none" stroke="currentColor" stroke-width="2"><circle cx="29" cy="20" r="10"/><path d="M10 51v-5a19 19 0 0 1 38 0v5"/></svg>
+          Your photo
+        </div>
+        <img src="photo.jpg" alt="Portrait of Anjali Chittivelu">
+      </div>
+    </div>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am an undergraduate Statistics and Data Science student at UCLA. My academic interests include statistical modeling, data visualization, and interdisciplinary research. Through research, community outreach, and clinical experiences, I have developed an appreciation for using data and effective communication to address practical challenges in healthcare settings, primarily in the dental field. My professional goals are to pursue a career in dentistry.</p>
+      <div class="education">
+        <h3>University of California, Los Angeles (UCLA)</h3>
+        <p>B.S. Statistics and Data Science &middot;Expected March 2027</p>
+      </div>
+    </section>
+    <section id="experience">
+      <p class="eyebrow">My background</p>
+      <h2>Experience</h2>
+      <div class="cards">
+        <article>
+          <p class="tag">Research</p>
+          <h3>UCLA Elegant Mind Club</h3>
+          <p>Contributed to interdisciplinary research involving experimental design, behavioral data analysis, and collaborative problem-solving. Presented research at UCLA Undergraduate Research Week.</p>
+        </article>
+        <article>
+          <p class="tag">Leadership &amp; community outreach</p>
+          <h3>TechUP UCLA</h3>
+          <p>Helped organize digital literacy workshops and supported community members in using technology, accessing online resources, and developing digital skills.</p>
+        </article>
+        <article>
+          <p class="tag">Clinical Experience</p>
+          <h3>Absolute Dental - Oral Surgery Shadowing</h3>
+          <p>Gained exposure to oral surgical procedures including tooth extractions and pre/post- operative care. Followed clinical workflow and patient management in a surgical dental setting.</p>
+        </article>
+        <article>
+          <p class="tag">Clinical Experience</p>
+          <h3>Dentistry for Children - Pediatric Dentistry Shadowing</h3>
+          <p>Observed pediatric dental procedures including extractions, root canals, and fillings under general anesthesia. Learned how dentists adapt communication and care strategies for young patients and families</p>
+        </article>
+        <article>
+          <p class="tag">Clinical Experience</p>
+          <h3>Discover Smiles - General Dentistry Shadowing</h3>
+          <p>Observed a variety of general dental procedures including tooth extractions, fillings, and crowns, implants, and root canals. Gained understanding of clinical workflow and patient care in general dentistry. Assisted with operative clean up, instrument sterilization, and taking dental x-rays.</p>
+        </article>
+        <article>
+          <p class="tag">Clinical Experience</p>
+          <h3>Hawkes Clinic - Medical Volunteering </h3>
+          <p>Assisted doctor with patient intake and recorded patient vital signs including weight, temperature, and ECG. Support clinic focused on providing accessible and affordable healthcare to underserved populations.</p>
+        </article>
+        <article>
+          <p class="tag">Clinical Work Experience</p>
+          <h3>P&G Orthodontics - Patient Services Coordinator</h3>
+          <p>Observed orthodontic treatments including traditional braces and invisalign. Assisted with instrument sterilization, material setup, and taking x-rays. Conducted chart audits, helped develop tracking systems for clinic performance statistics. Assisted with front desk operations and managed social media accounts.</p>
+        </article>
+      </div>
+    </section>
+    <section id="projects">
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <p class="tag">Exploratory data analysis</p>
+          <h3>Restaurant Ratings Analysis</h3>
+          <p>Explored associations between restaurant characteristics and customer ratings using statistical analysis and data visualization on Yelp data.</p>
+        </article>
+        <article>
+          <p class="tag">Experimental research</p>
+          <h3>3D Facial Recognition vs. 1D Word Processing in Spatial and Hyperspatial Dimensions &amp; Data Analysis</h3>
+          <p>Studied differences in how the human brain processes different visual stimuli, namely, faces and words. Served as Project Co-Coordinator tasked with organizing meetings, training new members, and delegating tasks.</p>
+        </article>
+        <article>
+          <p class="tag">Experimental research</p>
+          <h3>Associative Learning in Hydra Vulgaris: Can Red Light Predict Mechanical Stimulation? &amp; Data Analysis</h3>
+          <p>Studied the effect of light and motor stimulation on hydra with the possibility of associative learning.</p>
+        </article>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul class="skills">
+        <li>R</li><li>Python</li><li>MATLAB</li><li>Statistical Analysis</li><li>Data Visualization</li><li>Experimental Design</li>
+      </ul>
+    </section>
+    <section id="contact" class="contact">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's Connect</h2>
+      <p>I welcome opportunities to connect and collaborate.</p>
+      <div class="buttons">
+        <a class="button primary" href="mailto:anj41i@ucla.edu">Email Me: anj41i@ucla.edu</a>
+        <a class="button secondary" href="Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </section>
+  </main>
+  <footer> &copy; 2026 Anjali Chittivelu </footer>
+</body>
+</html>
